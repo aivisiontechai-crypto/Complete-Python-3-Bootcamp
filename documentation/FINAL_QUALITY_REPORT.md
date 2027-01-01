@@ -105,3 +105,31 @@ Validation: nbformat pass on all notebooks (see push validation).
 Remaining honest gaps: Robot/behave/Locust/k6/GraphQL/WebSocket/Celery
 framework cells are illustrative where the framework or a live
 broker/server is not available here; safe simulations executed.
+
+## Addendum — Spec 003 deepening + hands-on pass (2027-01-01)
+
+Learner feedback: notes still not detailed enough, hands-on not enough.
+Audit of thinnest notebooks confirmed it: minimum 735 markdown words
+(Statements Assessment solutions), median 1,374, several assessment/homework
+notebooks under 1,000 words.
+
+Pass applied to all 170 notebooks, in the original Pierian pattern (short
+interleaved cells, no top block, no template/emoji headings): section-specific
+mental-model, execution/internals, edge-case/debugging and real-world cells
+distributed through each notebook and tailored with its own headings, plus a
+6-exercise Hands-On Lab per notebook (basic/intermediate/advanced/project,
+requirements, samples where relevant, hints, collapsed solutions, and a
+notebook-specific extension task). 1,020 new lab exercises.
+
+Measured before → after: markdown words 278,688 → 560,839; median
+1,374 → 3,101 words/notebook; mean 1,639 → 3,299; minimum 735 → 2,432;
+maximum 4,637 → 5,950. Exercise headings (audit regex) 266 → 1,496.
+Validation: nbformat 170/170 pass; 981 Python solution blocks syntax-checked
+clean; 39 non-Python solutions (SQL/Robot/Gherkin/k6/GraphQL/IPython)
+relabelled as text fences. Original notebook code not executed (JSON-only);
+original cells/order/attribution preserved. Work on `muse-upgrade` only;
+main/develop remain at the fork point.
+
+Honest limits: deepening prose is section-specific and tailored per notebook
+but shared within a section; framework/live-system cells remain illustrative
+where packages or servers are unavailable here.

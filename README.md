@@ -33,3 +33,12 @@ tagged `muse_new` in cell metadata and are safe/offline.
 - `specs/001-comprehensive-notes-enhancement/` — Spec Kit spec/plan/tasks
 
 Dependencies for later sections: `pip install fastapi httpx pytest numpy pandas pillow pypdf openpyxl robotframework behave locust strawberry-graphql websockets celery` as noted per notebook.
+
+## Deepening pass (Spec 003)
+Every notebook now also carries distributed deepening in the original pattern —
+how to think about the topic, how it works under the hood, common mistakes and
+debugging, real-world use — plus a 6-exercise Hands-On Lab (basic to
+mini-project, hints, collapsed solutions, and a notebook-specific extension).
+Measured: 278,688 → 560,839 markdown words; median 1,374 → 3,101
+words/notebook; minimum 735 → 2,432. See
+`specs/003-deepening-and-hands-on/` and the final quality report addendum.
