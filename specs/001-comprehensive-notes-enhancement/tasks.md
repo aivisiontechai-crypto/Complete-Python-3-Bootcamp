@@ -1,0 +1,13 @@
+# Tasks 001
+- [x] T001 Verify branches main/develop/muse-upgrade at fork point ed69ec6
+- [x] T002 Audit 106 notebooks → documentation/NOTE_QUALITY_AUDIT.md
+- [x] T003 Enhance sections 00–04 (36 notebooks)
+- [x] T004 Enhance sections 05–09 (23 notebooks)
+- [x] T005 Enhance sections 10–14 (21 notebooks)
+- [x] T006 Enhance sections 15–19 + Jupyter Guide (26 notebooks)
+- [x] T007 Add modern sections 20–27 (25 notebooks)
+- [x] T008 Add role tracks 28–31 (16 notebooks)
+- [x] T009 README roadmap + progress doc
+- [x] T010 Repo-wide validation + FINAL_QUALITY_REPORT.md
+- [ ] T011 Push muse-upgrade only, verify remote
+- [ ] T012 Converge: spec vs delivered, fix gaps
