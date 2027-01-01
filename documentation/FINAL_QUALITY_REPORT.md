@@ -133,3 +133,13 @@ main/develop remain at the fork point.
 Honest limits: deepening prose is section-specific and tailored per notebook
 but shared within a section; framework/live-system cells remain illustrative
 where packages or servers are unavailable here.
+
+## Addendum — pandas/NumPy/Airflow/Paramiko/PyWinRM coverage
+Before: pandas mentions 149 / NumPy 86 across 3 section-25 notebooks
+(~2,800 markdown words each); Airflow 47 mentions in 1 notebook shared with
+dbt; Paramiko 0, PyWinRM 0. Added 8 notebooks (3,513–5,488 markdown words
+each, 41–53 cells, 6 hands-on exercises each with collapsed solutions):
+25/04–06, 29/05–06, 38/01–03. Total 170 → 178 notebooks. Validation:
+nbformat pass, all code compile-checked; NumPy/pandas notebooks executed
+end-to-end (one assert_frame_equal dtype bug found and fixed); Airflow and
+Paramiko/PyWinRM cells illustrative/stub-tested, no live hosts or credentials.

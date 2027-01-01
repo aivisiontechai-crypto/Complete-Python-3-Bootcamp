@@ -6,7 +6,7 @@ Course files for the Complete Python 3 Bootcamp, comprehensively enhanced on the
 Copyright (©) by Pierian Data Inc. Original course:
 https://www.udemy.com/complete-python-bootcamp/?couponCode=COMPLETE_GITHUB
 
-## Roadmap (170 notebooks)
+## Roadmap (178 notebooks)
 
 | Stage | Sections | Focus |
 |---|---|---|
@@ -19,6 +19,7 @@ https://www.udemy.com/complete-python-bootcamp/?couponCode=COMPLETE_GITHUB
 | One-stop completion | 32–35 | Advanced OOP/internals, modern Python/stdlib, software engineering/performance/security, data/databases/ML foundations |
 | Testing completion | 36 | Robot Framework, BDD with behave, performance testing (Locust/k6), security testing depth |
 | Realtime & jobs | 37 | GraphQL depth, WebSockets depth, Celery and background jobs |
+| Remote automation | 38 | Paramiko SSH/SFTP, PyWinRM Windows remote, fleet patterns/safety/testing |
 
 ## How to study
 Open notebooks in order within a section. Read the explanation, predict each code
@@ -32,7 +33,7 @@ tagged `muse_new` in cell metadata and are safe/offline.
 - `documentation/FINAL_QUALITY_REPORT.md` — measured final counts and validation
 - `specs/001-comprehensive-notes-enhancement/` — Spec Kit spec/plan/tasks
 
-Dependencies for later sections: `pip install fastapi httpx pytest numpy pandas pillow pypdf openpyxl robotframework behave locust strawberry-graphql websockets celery` as noted per notebook.
+Dependencies for later sections: `pip install fastapi httpx pytest numpy pandas pillow pypdf openpyxl robotframework behave locust strawberry-graphql websockets celery paramiko pywinrm apache-airflow` as noted per notebook.
 
 ## Deepening pass (Spec 003)
 Every notebook now also carries distributed deepening in the original pattern —
@@ -42,3 +43,12 @@ mini-project, hints, collapsed solutions, and a notebook-specific extension).
 Measured: 278,688 → 560,839 markdown words; median 1,374 → 3,101
 words/notebook; minimum 735 → 2,432. See
 `specs/003-deepening-and-hands-on/` and the final quality report addendum.
+
+## Coverage completion: pandas / NumPy / Airflow / Paramiko / PyWinRM
+Audit found pandas+NumPy in only 3 notebooks, Airflow shared one notebook with
+dbt, and Paramiko/PyWinRM absent. Added 8 notebooks in the original pattern:
+NumPy advanced (ufuncs/linalg/random/memory), pandas reshaping/MultiIndex/
+accessors, pandas IO/performance/copy-on-write/testing (section 25, now 6);
+Airflow depth and Airflow production/testing/deployment (section 29, now 6);
+and section 38 Remote Automation — Paramiko SSH/SFTP, PyWinRM, and remote
+patterns/safety/testing. Total 178 notebooks.
