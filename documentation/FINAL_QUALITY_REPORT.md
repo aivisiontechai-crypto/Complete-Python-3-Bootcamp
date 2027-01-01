@@ -41,3 +41,28 @@ and 1 truncated `center()` note completed. After: 0 heading-only, 0 tiny, 0 empt
 code cells; remaining 23 flags are legitimate uses ("placeholder" as a concept,
 homework "fill in" instructions, mathematical ellipsis). Validation: 147/147
 nbformat pass, 0 errors, 197,750 markdown words.
+
+## Addendum — Spec 002 one-stop convergence + pattern restoration (2027-01-01)
+
+Speckit analyze verdict before: strong core/modern/role curriculum, NOT one-stop.
+147 notebooks, 197,750 markdown words, median 1,286; gaps metaclass/weakref/
+bytearray/memoryview/pattern-matching/ABC/classmethod/operator-overload/design
+patterns/profiling/Git-Linux-CLI/matplotlib/statistics/SQLite-SQLAlchemy/security
+at 0–2 mentions; thinnest sections 05/11/14/28–31 (medians 880–1,107).
+Also broke the original writing pattern: 844 emoji/A–L template cells.
+
+Implemented: sections 32–35 (16 notebooks: advanced OOP & internals, modern
+Python & stdlib, software engineering/performance/security, data/databases/ML),
+thin sections deepened interleaved (medians now 1,140–1,376), and pattern
+restoration across all notebooks — emoji/A–L template headings removed (844→0),
+insertions retitled as natural Pierian-style sections (Before We Start / How It
+Works / Example / Pros and Cons / Common Mistakes / Interview Questions /
+Wrapping Up), dense cells split into short flow, repeated filler removed.
+Original cells, order, attribution and Great!/Up-next closings preserved.
+
+After: 163 notebooks, 6,398 cells, 229,126 markdown words, median 1,288,
+min 735; nbformat 163/163 pass. Remaining honest gaps: GraphQL/WebSocket/Celery
+awareness-only; FastAPI/pytest/Playwright/Selenium/PySpark/Airflow/SQLAlchemy/
+scikit-learn cells compile-checked/illustrative where packages or live systems
+are unavailable here; checkpoint copies remain (snapshot push cannot delete);
+27 intentional-error teaching code cells remain as in the original.

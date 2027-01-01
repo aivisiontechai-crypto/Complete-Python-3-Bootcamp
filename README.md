@@ -1,15 +1,12 @@
 # Complete Python 3 Bootcamp — Comprehensive Notes Edition
 
 Course files for the Complete Python 3 Bootcamp, comprehensively enhanced on the
-`muse-upgrade` branch: every notebook teaches in flow (objectives, prerequisites,
-concept + internals beside the code, progressive worked examples with expected
-outputs, pitfalls/debugging, real-world use, best practices, interview Q&A with
-detailed answers, exercises with separate solutions, takeaways checklist).
+`muse-upgrade` branch: every notebook teaches in the original Pierian flow — short `## Topic` sections, a few sentences, a tiny code cell, a bridge line, repeat — with detailing integrated inside that pattern: internals beside the code, worked examples with expected outputs, common mistakes, real-world use, interview questions with detailed answers, and exercises with separate solutions.
 
 Copyright (©) by Pierian Data Inc. Original course:
 https://www.udemy.com/complete-python-bootcamp/?couponCode=COMPLETE_GITHUB
 
-## Roadmap (147 notebooks)
+## Roadmap (163 notebooks)
 
 | Stage | Sections | Focus |
 |---|---|---|
@@ -19,6 +16,7 @@ https://www.udemy.com/complete-python-bootcamp/?couponCode=COMPLETE_GITHUB
 | Applied Python | 13–19 | Web scraping, images, PDFs/spreadsheets, email, advanced structures, capstone, GUIs |
 | Modern Python | 20–27 | DSA, asyncio, pytest, packaging, FastAPI, NumPy/pandas, typing, concurrency |
 | Role tracks | 28–31 | Python Developer, Data Engineer, ETL Tester, Automation Test Engineer |
+| One-stop completion | 32–35 | Advanced OOP/internals, modern Python/stdlib, software engineering/performance/security, data/databases/ML foundations |
 
 ## How to study
 Open notebooks in order within a section. Read the explanation, predict each code
