@@ -66,3 +66,42 @@ awareness-only; FastAPI/pytest/Playwright/Selenium/PySpark/Airflow/SQLAlchemy/
 scikit-learn cells compile-checked/illustrative where packages or live systems
 are unavailable here; checkpoint copies remain (snapshot push cannot delete);
 27 intentional-error teaching code cells remain as in the original.
+
+## Addendum — remaining frameworks + hands-on audit (2027-01-01)
+
+Added sections 36–37 (7 notebooks): Robot Framework, BDD with behave,
+performance testing with Locust/k6, security testing depth, GraphQL depth,
+WebSockets depth, and Celery/background jobs — previously thin or
+awareness-only. Each follows the original Pierian pattern (short topic
+sections, tiny interleaved code, expected output, bridge) with A–L detailing
+distributed naturally, not as template headings: objectives/prerequisites,
+concept and internals, syntax, progressive examples, pitfalls/debugging,
+real-world use, best practices, interview Q&A with detailed answers,
+exercises with separate collapsed solutions, and takeaways. New notebooks:
+2,155–3,191 markdown words each, 4 exercises each
+(basic/intermediate/advanced/real-world), framework code labelled
+illustrative with install commands where packages/live systems are absent,
+safe pure-Python cells executed.
+
+Hands-on audit: original sections were strong (exercise/assessment/project
+headings throughout, milestone projects in 04/08/18); role and advanced
+sections 28–35 plus 06 were thin at ~1 exercise heading per notebook.
+Expanded all 33 of those notebooks in place with Basic / Intermediate /
+Advanced / Real-World Challenge exercises, each with requirements, sample
+input, expected output, and a separate collapsed solution
+(+30,768 markdown words; exercise headings 33 → 198 in those sections).
+
+A–L marker audit across all 170 notebooks (measured, not assumed):
+examples/expected output 170/170, pitfalls 170/170, real-world 170/170,
+interview 170/170, exercises 170/170, solutions 170/170, takeaways 170/170,
+concept/internals 157/170, objectives/prerequisites explicitly headed
+117/170 and best-practices/pros-cons explicitly headed 116/170 — the rest
+carry that material inside topic sections/exercise notebooks without those
+exact headings, rather than adding generic filler cells.
+
+After: 170 notebooks, 6,945 cells, 278,688 markdown words, median 1,374,
+min 735; 510 exercise/challenge/assessment/project/practice headings.
+Validation: nbformat pass on all notebooks (see push validation).
+Remaining honest gaps: Robot/behave/Locust/k6/GraphQL/WebSocket/Celery
+framework cells are illustrative where the framework or a live
+broker/server is not available here; safe simulations executed.

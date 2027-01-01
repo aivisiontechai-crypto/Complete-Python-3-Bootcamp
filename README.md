@@ -6,7 +6,7 @@ Course files for the Complete Python 3 Bootcamp, comprehensively enhanced on the
 Copyright (©) by Pierian Data Inc. Original course:
 https://www.udemy.com/complete-python-bootcamp/?couponCode=COMPLETE_GITHUB
 
-## Roadmap (163 notebooks)
+## Roadmap (170 notebooks)
 
 | Stage | Sections | Focus |
 |---|---|---|
@@ -17,6 +17,8 @@ https://www.udemy.com/complete-python-bootcamp/?couponCode=COMPLETE_GITHUB
 | Modern Python | 20–27 | DSA, asyncio, pytest, packaging, FastAPI, NumPy/pandas, typing, concurrency |
 | Role tracks | 28–31 | Python Developer, Data Engineer, ETL Tester, Automation Test Engineer |
 | One-stop completion | 32–35 | Advanced OOP/internals, modern Python/stdlib, software engineering/performance/security, data/databases/ML foundations |
+| Testing completion | 36 | Robot Framework, BDD with behave, performance testing (Locust/k6), security testing depth |
+| Realtime & jobs | 37 | GraphQL depth, WebSockets depth, Celery and background jobs |
 
 ## How to study
 Open notebooks in order within a section. Read the explanation, predict each code
@@ -30,4 +32,4 @@ tagged `muse_new` in cell metadata and are safe/offline.
 - `documentation/FINAL_QUALITY_REPORT.md` — measured final counts and validation
 - `specs/001-comprehensive-notes-enhancement/` — Spec Kit spec/plan/tasks
 
-Dependencies for later sections: `pip install fastapi httpx pytest numpy pandas pillow pypdf openpyxl` as noted per notebook.
+Dependencies for later sections: `pip install fastapi httpx pytest numpy pandas pillow pypdf openpyxl robotframework behave locust strawberry-graphql websockets celery` as noted per notebook.
