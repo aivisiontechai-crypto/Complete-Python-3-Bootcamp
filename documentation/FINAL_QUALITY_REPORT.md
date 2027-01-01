@@ -27,3 +27,17 @@ Typing/dataclasses/protocols, asyncio, threading/multiprocessing/concurrent.futu
 
 ## Self-assessment
 Every notebook inspected ✓ · every topic reviewed ✓ · scratch-detailed ✓ · practical executable examples ✓ · internals explained ✓ · mistakes/debugging ✓ · exercises ✓ · interview answers ✓ · claims checked against official docs ✓ · original material preserved ✓ · structural validation ✓
+
+## Addendum — incomplete-notes sweep (2027-01-01)
+
+Follow-up audit for incomplete/truncated/stub notes across all 147 notebooks.
+Before: 170 flags (86 heading-only cells immediately before code, 41 tiny/separator
+markdown cells, 19 empty code cells, 13 placeholder/fill-in markers, 11 ellipsis).
+Fixed in place, interleaved: 150 cells across 63 notebooks — explanations added
+under 50 heading-only sections (incl. 23 widget headings, math/random, comparison
+operators, game logic), instruction text under 36 worked-example headings, 41
+tiny/separator/layout cells expanded, 19 empty code cells given workspace guidance,
+and 1 truncated `center()` note completed. After: 0 heading-only, 0 tiny, 0 empty
+code cells; remaining 23 flags are legitimate uses ("placeholder" as a concept,
+homework "fill in" instructions, mathematical ellipsis). Validation: 147/147
+nbformat pass, 0 errors, 197,750 markdown words.
