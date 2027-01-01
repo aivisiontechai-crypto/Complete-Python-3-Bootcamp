@@ -9,5 +9,5 @@
 - [x] T008 Add role tracks 28–31 (16 notebooks)
 - [x] T009 README roadmap + progress doc
 - [x] T010 Repo-wide validation + FINAL_QUALITY_REPORT.md
-- [ ] T011 Push muse-upgrade only, verify remote
-- [ ] T012 Converge: spec vs delivered, fix gaps
+- [x] T011 Push muse-upgrade only, verify remote
+- [x] T012 Converge: spec vs delivered, fix gaps
